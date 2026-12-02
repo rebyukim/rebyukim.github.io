@@ -113,7 +113,18 @@
   ::-webkit-scrollbar-track { background: var(--cream); }
   ::-webkit-scrollbar-thumb { background: var(--rule); }
 
+  .cert-section { padding: 80px 48px; border-bottom: 1px solid var(--rule); }
+  .cert-label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 48px; }
+  .cert-item { display: grid; grid-template-columns: 200px 1fr 160px; gap: 40px; padding: 32px 0; border-top: 1px solid var(--rule); }
+  .cert-issuer { font-family: 'DM Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--warm-mid); padding-top: 4px; line-height: 1.8; }
+  .cert-name { font-size: clamp(18px, 2vw, 24px); font-weight: 300; color: var(--ink); }
+  .cert-date { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.08em; color: var(--warm-mid); text-align: right; padding-top: 4px; }
+  .cert-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 2px; }
+
   @media (max-width: 768px) {
+    .cert-section { padding: 60px 24px; }
+    .cert-item { grid-template-columns: 1fr; gap: 8px; }
+    .cert-date { text-align: left; }
     .cursor, .cursor-ring { display: none; }
     body { cursor: auto; }
     nav { padding: 20px 24px; }
@@ -170,6 +181,7 @@
       <a href="#story">Background</a>
       <a href="#publications">Publications</a>
       <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
     </nav>
   </div>
   <div class="about-photo reveal">
@@ -277,6 +289,24 @@
   <span class="skill-tag">WCAG / Accessibility</span>
   <span class="skill-tag">Notion</span>
   <span class="skill-tag">Google Workspace</span>
+</div>
+
+<div class="cert-section reveal" id="certifications">
+  <div class="cert-label">Certifications</div>
+  <div class="cert-item">
+    <span class="cert-issuer">IDEO U</span>
+    <div class="cert-name">Human-Centered Service Design<br>
+      <a class="cert-link" href="ideou-human-centered-service-design.pdf" target="_blank" rel="noopener">View Certificate →</a>
+    </div>
+    <span class="cert-date">Nov 2026</span>
+  </div>
+  <div class="cert-item">
+    <span class="cert-issuer">HubSpot<br>Academy</span>
+    <div class="cert-name">Inbound Certification<br>
+      <a class="cert-link" href="https://app-na2.hubspot.com/academy/achievements/6g039bv1/en/1/rebecca-kim/inbound" target="_blank" rel="noopener">View Credential →</a>
+    </div>
+    <span class="cert-date">Feb 2026</span>
+  </div>
 </div>
 
 <footer>
