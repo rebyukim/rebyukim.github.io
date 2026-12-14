@@ -110,7 +110,9 @@
   /* Partners */
   .partners-section { padding: 80px 48px; border-bottom: 1px solid var(--rule); }
   .partners-label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 32px; }
-  .partners-brand-row { display: flex; align-items: center; gap: 16px; margin-bottom: 40px; }
+  .partners-brand-row { display: inline-flex; align-items: center; gap: 16px; margin-bottom: 40px; text-decoration: none; cursor: none; }
+  a.partners-brand-row:hover span { color: var(--accent); }
+  .partners-brand-row span { transition: color 0.2s; }
   .partners-brand-row img { height: 30px; width: auto; display: block; }
   .partners-brand-row span { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--warm-mid); }
   .partners-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
@@ -345,10 +347,10 @@
 
 <div class="partners-section reveal">
   <div class="partners-label">Venue, Vendor & Community Partners</div>
-  <div class="partners-brand-row">
+  <a class="partners-brand-row" href="https://mcngroup.vip/" target="_blank" rel="noopener">
     <img src="mcn-group-logo-mark.png" alt="MCN Group logo">
-    <span>Produced under the MCN Group brand</span>
-  </div>
+    <span>Produced under the MCN Group brand · mcngroup.vip ↗</span>
+  </a>
   <div class="partners-grid">
 
     <a class="partner-card" href="https://mightychickdfw.com/" target="_blank" rel="noopener">
